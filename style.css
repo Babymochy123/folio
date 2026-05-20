@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+}
+header{
+   background-color: brown;
+   color: white;
+   text-align: center; 
+    padding: 1rem;
+
+}
+section{
+    padding: 1rem;
+}
+#about{
+    background-color: lightgray;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+
+}
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+}
+main{
+    padding: 1rem;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+.box{
+    border: 1px solid black;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+button{
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+}
+.media{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+}
+.project{
+    border: 1px solid black;
+    padding: 1rem;
+    width: calc(33.333% - 2rem);
+}
+input[type="text"], input[type="email"], textarea{
+    width: 100%;
+    padding: 1rem;
+    margin: 1rem 0;
+    border: 1px solid #ccc;
+}
+img{
+    max-width: 20rem;
+    height: auto;
+}
